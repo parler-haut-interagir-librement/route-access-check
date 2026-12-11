@@ -22,7 +22,7 @@
     "require": {
         "php": ">=8.5",
         "ext-mbstring": "*",
-        "symfony/http-foundation": "^8.2",
+        "symfony/http-foundation": "^8.2.1",
         "symfony/routing": "^8.2"
     },
     "require-dev": {
@@ -46,7 +46,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
